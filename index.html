@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#075E54" />
+  <title>OwodéShop</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="apple-touch-icon" href="./logo.png" />
+  <script type="module" crossorigin src="./index-CHOqOqqf.js"></script>
+  <link rel="stylesheet" crossorigin href="./index-CmstaGof.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-content header-two-rows">
+      <div class="header-row-top">
+        <button id="burger-btn" class="icon-btn" type="button" aria-label="Ouvrir le menu">☰</button>
+        <h1 class="app-title app-title-styled">OwodéShop</h1>
+        <span class="benin-flag-wrap" title="Bénin" aria-label="Drapeau du Bénin">
+          <svg class="benin-flag" viewBox="0 0 30 20" width="22" height="15" role="img" aria-label="Drapeau du Bénin">
+            <rect x="0" y="0" width="12" height="20" fill="#008751" />
+            <rect x="12" y="0" width="18" height="10" fill="#FCD116" />
+            <rect x="12" y="10" width="18" height="10" fill="#E8112D" />
+          </svg>
+        </span>
+      </div>
+      <div class="header-date-line">
+        <span id="header-current-date" class="header-current-date"></span>
+      </div>
+      <div class="header-row-bottom">
+        <div id="header-user-info" class="header-user-info hidden">
+          <span id="user-role-badge" class="user-role-badge"></span>
+          <button id="header-logout-btn" class="header-logout-btn" type="button" title="Se déconnecter" aria-label="Se déconnecter">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+          </button>
+        </div>
+        <div class="header-spacer"></div>
+        <button id="cloud-status-badge" class="cloud-status-badge status-offline" type="button" title="État de synchronisation Cloud — cliquer pour synchroniser">
+          <span class="cloud-dot"></span>
+          <span id="cloud-status-text">Hors ligne</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="drawer-overlay" class="drawer-overlay" aria-hidden="true"></div>
+  <aside id="app-drawer" class="app-drawer" aria-label="Menu principal">
+    <div class="drawer-header">
+      <img src="./logo.png" alt="Logo OwodéShop" class="drawer-logo" />
+      <div class="drawer-brand">
+        <strong>OwodéShop</strong>
+        <span>Gestion Boutique</span>
+      </div>
+    </div>
+
+    <nav id="drawer-nav" class="drawer-nav"></nav>
+
+    <div class="drawer-footer">
+      <div id="drawer-user-info" class="drawer-user-info">
+        <div class="user-avatar" id="drawer-user-avatar">O</div>
+        <div class="user-meta">
+          <div id="drawer-user-name" class="user-name">Invité</div>
+          <div id="drawer-user-role" class="user-role">Non connecté</div>
+        </div>
+      </div>
+      <button id="logout-btn" class="btn btn-danger btn-block" type="button">Déconnexion</button>
+    </div>
+  </aside>
+
+  <main id="app-main" class="app-main"></main>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <footer class="app-footer">
+    <p>Conçu par Atizoun Plateny AMOUSSOU / ATIZOUN DIGICOM</p>
+    <p>Email : atizoun@gmail.com – Tél : 01 97 74 40 35</p>
+  </footer>
+
+</body>
+</html>
